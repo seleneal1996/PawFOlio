@@ -1,0 +1,53 @@
+@import 'src/styles'
+
+#hero 
+  background-image: url('/assets/img/hero-bg.jpg')
+  background-size: cover
+  background-position: center center
+  background-repeat: no-repeat
+  display: flex
+  align-items: center
+  justify-content: center
+  text-align: center
+  color: white
+  position: relative
+  height: 100vh
+  background-attachment: fixed
+  filter: brightness(0.7)
+  overflow: hidden
+
+  &::before 
+    content: ''
+    position: absolute
+    top: 0
+    left: 0
+    right: 0
+    bottom: 0
+    background: rgba(0, 0, 0, 0.9)
+    z-index: 1
+  
+
+  .container 
+    position: relative
+    z-index: 2
+    color: white
+    padding: 20px
+    border-radius: 8px
+  
+
+  h1 
+    font-size: 3rem
+    font-weight: bold
+    margin-bottom: 20px
+    color: $color-theme-hero-bg-1-hex
+  
+
+  p 
+    font-size: 1.45rem
+    margin-bottom: 30px
+    color: $color-theme_hero-bg-4-hex
+  
+
+  .btn 
+    @extend .btn
+  

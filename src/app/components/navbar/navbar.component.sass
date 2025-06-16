@@ -1,0 +1,41 @@
+@import 'src/styles'
+.navbar
+  background-color: $navbar-bg
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1)
+  position: fixed
+  top: 0
+  left: 0
+  width: 100%
+  z-index: 1000
+  padding: 0.5rem 1rem
+  .navbar-brand
+    font-size: 1.5rem
+    font-weight: bold
+    color: $text-color
+    &:hover
+      color: $hover-color
+  
+  .nav-link
+    color: $text-color
+    font-size: 1rem
+    margin-left: 1rem
+    transition: color 0.3s ease
+    &:hover
+      color: $hover-color
+
+  .btn-outline-light
+    border-color: $text-color
+    color: $text-color
+    padding: 0.5rem 1rem
+    font-size: 0.9rem
+    &:hover
+      background-color: $text-color
+      color: $navbar-bg
+
+// Responsive: Estilos adicionales para dispositivos móviles
+@media (max-width: 768px)
+  .navbar-nav
+    text-align: center
+    
+    .nav-item
+      margin-bottom: 0.5rem
